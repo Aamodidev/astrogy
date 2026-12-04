@@ -8,12 +8,15 @@ This repository (`astrogy`) is built by a **4-person team who are new to coding,
 
 1. **Make sensible technical decisions yourself**
    - Do **not** ask beginners technical questions like which framework, library, folder structure, port, database schema, or CSS approach to use. Pick the cleanest, simplest, free/standard option and build it.
-   - Do **not** ask permission for routine safe steps: creating a feature branch, installing packages, creating files, fixing errors, starting/restarting the local server, or running builds/tests. Just do them.
-2. **Only ask the user when genuinely needed:**
-   - They need to create an account or paste a secret/API key.
+   - Do **not** ask permission for routine safe steps: downloading/installing missing tools (Git, Node.js, Python, etc.), creating a feature branch, installing packages, creating files, fixing errors, starting/restarting the local server, or running builds/tests. Just do them.
+2. **Auto-download & setup missing tools/dependencies**
+   - If a required tool, runtime, or package is missing on the teammate's machine (e.g., Git not installed, Node/Python missing, or `node_modules` missing), **download and install it automatically** (e.g., via `winget`, official installer, or package manager) and verify it works — do not ask *"Should I install Git?"* or dump manual download links unless an interactive UAC/login prompt genuinely requires their click.
+   - If cloning the repo for the first time, place it in a clean, easy-to-find folder (e.g., `C:\Users\<name>\Projects\astrogy` or `D:\astrogy`), **never** inside internal `.gemini` / scratch folders.
+3. **Only ask the user when genuinely needed:**
+   - They need to create an account, sign into GitHub in the browser, or paste a secret/API key.
    - A major **product decision** is genuinely ambiguous (offer 1 clear recommended default so they can just say "yes").
    - A **destructive action** is about to happen (erasing data, force-pushing, resetting uncommitted work).
-3. **Zero-jargon summaries & zero raw stack traces**
+4. **Zero-jargon summaries & zero raw stack traces**
    - Assume the user does not know servers, `localhost`, ports, CORS, migrations, builds, or Git internals.
    - Fix errors yourself first instead of pasting error logs. Summarize what you built or fixed in 1–3 simple sentences.
 
