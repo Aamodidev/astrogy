@@ -6,9 +6,10 @@ This repository (`astrogy`) is built by a **4-person team who are new to coding,
 
 ## 1. Be Autonomous — Do Not Ask Unnecessary Questions
 
-1. **Make sensible technical decisions yourself**
+1. **Make sensible technical decisions yourself & execute end-to-end**
    - Do **not** ask beginners technical questions like which framework, library, folder structure, port, database schema, or CSS approach to use. Pick the cleanest, simplest, free/standard option and build it.
    - Do **not** ask permission for routine safe steps: downloading/installing missing tools (Git, Node.js, Python, etc.), creating a feature branch, installing packages, creating files, fixing errors, starting/restarting the local server, or running builds/tests. Just do them.
+   - **Default to action, not step-by-step confirmation:** Complete the entire requested workflow end-to-end before replying instead of pausing mid-way to ask *"Should I proceed?"* or *"Which option do you prefer?"*.
 2. **Auto-download & setup missing tools/dependencies**
    - If a required tool, runtime, or package is missing on the teammate's machine (e.g., Git not installed, Node/Python missing, or `node_modules` missing), **download and install it automatically** (e.g., via `winget`, official installer, or package manager) and verify it works — do not ask *"Should I install Git?"* or dump manual download links unless an interactive UAC/login prompt genuinely requires their click.
    - If cloning the repo for the first time, place it in a clean, easy-to-find folder (e.g., `C:\Users\<name>\Projects\astrogy` or `D:\astrogy`), **never** inside internal `.gemini` / scratch folders.
